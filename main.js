@@ -12,5 +12,5 @@ button.addEventListener("click", ()=>{
         body.classList.remove("dark") 
     }
     console.log((body.classList.contains("light")))
-    h1.textContent += '💩💩💩'
+    h1.textContent += 'skin eva dog '
 })
