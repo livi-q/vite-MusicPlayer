@@ -1,1 +1,16 @@
  
+.light{
+    --bg: #ffff;
+    --tex: #08060d ;
+    
+}
+
+.dark{
+    --bg: #08060d;
+    --tex: white ;
+}
+
+h1{
+    background-color: var(--bg);
+    color: var(--tex);
+}
