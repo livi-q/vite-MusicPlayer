@@ -1,16 +1,30 @@
  
 .light{
-    --bg: #ffff;
-    --tex: #08060d ;
+    --bg: url("src/designFiles/lightmode/lightbg.png");
+    --border: #E0EBF2 ;
+    --text: #3C4D69;
     
 }
 
 .dark{
-    --bg: #08060d;
-    --tex: white ;
+    --bg: url("src/designFiles/darkmode/darkbg.png");
+    --border: #101010 ;
+    --text:#000000;
 }
 
-h1{
-    background-color: var(--bg);
-    color: var(--tex);
+body{
+    background-color: var(--border);
+    background-image: var(--bg);
+    background-size: contain ;
+    background-repeat: no-repeat;
+    background-position: center;
+    height:100vh;
+}
+
+#toggle{
+    background: radial-gradient(ellipse, rgba(255, 255, 255, 0.2), transparent);
+    border: none;
+    background-color: rgb;
+    border-radius: 35% ;
+    color: var(--text);
 }
